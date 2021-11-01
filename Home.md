@@ -61,3 +61,9 @@ We also need to set a minimum s bot level to some small >0 value.
 
 The key piece of src code is:
 
+https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/main/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90
+
+Other setups are under the same directory, e.g the case where we explicitly set the minimum depth to 10 m (no WAD).
+
+
+
