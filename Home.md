@@ -63,6 +63,10 @@ The key piece of src code is:
 
 https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/main/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90
 
+in particular zgr_sco:
+https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90#L1762
+
+
 Other setups are under the same directory, e.g the case where we explicitly set the minimum depth to 10 m (no WAD).
 
 
