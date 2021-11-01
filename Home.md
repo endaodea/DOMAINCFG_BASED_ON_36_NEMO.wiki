@@ -2,3 +2,55 @@
 
 Most important note is not to rely on this code. Ideally we need to get NEMO tools to do this in the first place.
 
+
+
+Key parts of the namelist are:
+
+|&namzgr_sco|
+|-|
+|ln_s_sf12=.true.,|
+|ln_s_sh94=.false.,|
+|ln_sigcrit=.true.,|
+|rn_alpha=4.4,|
+|rn_bb=0.8,|
+|rn_efold=0.0,|
+|rn_hc=60,|
+|rn_rmax=0.1,|
+|rn_sbot_max=10000.0,|
+| _**rn_sbot_min=1.0e-5,**_ |
+|rn_theta=6.0,|
+|rn_thetb=1.0,|
+|rn_zb_a=0.024,|
+|rn_zb_b=-0.2,|
+|rn_zs=1.0,|
+|/|
+
+
+
+and
+
+|&namdom|
+|-|
+|ldbletanh=.false.,|
+|nn_bathy=1,|
+|nn_msh=1,|
+|ppa0=999999.0,|
+|ppa1=999999.0,|
+|ppa2=999999.0,|
+|ppacr=9.0,|
+|ppacr2=999999.0,|
+|ppdzmin=6.0,|
+|ppe1_deg=999999.0,|
+|ppe1_m=999999.0,|
+|ppe2_deg=999999.0,|
+|ppe2_m=999999.0,|
+|ppglam0=999999.0,|
+|ppgphi0=999999.0,|
+|pphmax=5720.0,|
+|ppkth=23.563,|
+|ppkth2=999999.0,|
+|ppsur=999999.0,|
+|rn_bathy=100.0,|
+|rn_rdt=60.0,|
+|rn_wd_ref_depth=10.0,|
+|/|
