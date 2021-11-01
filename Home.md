@@ -54,3 +54,10 @@ and
 |rn_rdt=60.0,|
 |_**rn_wd_ref_depth=10.0,**_|
 |/|
+
+**rn_wd_ref_depth = 10** . means we set the reference level as 10 m. In a non WAD case this might be 0 m.
+We also need to set a minimum s bot level to some small >0 value.
+
+
+The key piece of src code is:
+
