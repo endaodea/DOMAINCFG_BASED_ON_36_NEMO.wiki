@@ -1,4 +1,9 @@
-# Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE
+# Table of contents
+1. [Some notes on using adhoc code to create a NEMO 4.0.x WEAD CFG FILE](#introduction)
+2. [What the changes in the code does](#codedoes)
+
+
+# Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE <a name="introduction"></a>
 
 Most important note is not to rely on this code. Ideally we need to get NEMO tools to do this in the first place.
 
@@ -69,7 +74,7 @@ https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff1
 
 Other setups are under the same directory, e.g the case where we explicitly set the minimum depth to 10 m (no WAD).
 
-## What the changes in the code do
+## What the changes in the code do <a name="codedoes"></a>
 
 First off it adds to the raw bathymetry the offset (say 10m)
 https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90#L1876
