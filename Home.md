@@ -78,5 +78,7 @@ Other setups are under the same directory, e.g the case where we explicitly set 
 
 First off it adds to the raw bathymetry the offset (say 10m)
 https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90#L1876
-
+```fortran
+      bathy(:,:) = bathy(:,:) + rn_wd_ref_depth !  Arbitrary reference level, This needs
+```
 
