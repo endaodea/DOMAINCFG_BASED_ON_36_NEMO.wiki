@@ -3,7 +3,8 @@
 2. [Sample Namelists](#namelist)
 3. [What the changes in the code does](#codedoes)
 4. [Other out of date CEOD comments](#other)
-5. [Sample Outputs](#outputs)
+5. [Code to write out data](#outdata)
+6. [Sample Outputs](#outputs)
 # Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE <a name="introduction"></a>
 
 Most important note is not to rely on this code. Ideally we need to get NEMO tools to do this in the first place.
@@ -113,7 +114,16 @@ Comments about zenv avoidance can be ignored as we have fixed that in package br
 The mesh mask comment could be relevant for weights creation when interpolating.
 We don't want to interpolate to the +10 m grid as in the domain cfg file.
 In reality we should be interpolating to the grid when the SSH is at rest.
-So I createe a separate mesh_mask file that has the SSH reduced by 10 m for weights creation.
+So I created a separate mesh_mask file that has the SSH reduced by 10 m for weights creation.
+
+## Code to write out data <a name=#outdata></a>
+
+domain.F90 has the extra output:
+https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domain.F90#L551
+```fortran
+      CALL iom_rstput( 0, 0, inum, 'rn_wd_ref_depth'   , rn_wd_ref_depth  ) ! replace this later with variable
+      CALL iom_rstput( 0, 0, inum, 'ht_wd', z2d )        !    ht_wd
+```
 
 ## Sample outputs <a name="outputs"></a>
 
