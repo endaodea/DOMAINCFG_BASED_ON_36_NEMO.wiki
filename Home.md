@@ -1,7 +1,7 @@
 # Table of contents
 1. [Some notes on using adhoc code to create a NEMO 4.0.x WEAD CFG FILE](#introduction)
 2. [What the changes in the code does](#codedoes)
-
+3. [Other out of date CEOD comments](#other)
 
 # Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE <a name="introduction"></a>
 
@@ -97,3 +97,9 @@ https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff1
       bathy(:,:) = bathy(:,:) + rn_wd_ref_depth !  Arbitrary reference level, This needs
 ```
 
+## Other out of date CEOD comments <a name="other"></a>
+Comments about zenv avoidance can be ignored as we have fixed that in package branch
+The mesh mask comment could be relevant for weights creation when interpolating.
+We don't want to interpolate to the +10 m grid as in the domain cfg file.
+In reality we should be interpolating to the grid when the SSH is at rest.
+So I createe a separate mesh_mask file that has the SSH reduced by 10 m for weights creation.
