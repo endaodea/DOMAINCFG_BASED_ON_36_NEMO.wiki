@@ -1,8 +1,9 @@
 # Table of contents
 1. [Some notes on using adhoc code to create a NEMO 4.0.x WEAD CFG FILE](#introduction)
-2. [What the changes in the code does](#codedoes)
-3. [Other out of date CEOD comments](#other)
-4. [Sample Outputs](#outputs)
+2. [Sample Namelists](#namelist)
+3. [What the changes in the code does](#codedoes)
+4. [Other out of date CEOD comments](#other)
+5. [Sample Outputs](#outputs)
 # Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE <a name="introduction"></a>
 
 Most important note is not to rely on this code. Ideally we need to get NEMO tools to do this in the first place.
@@ -73,6 +74,16 @@ https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff1
 
 
 Other setups are under the same directory, e.g the case where we explicitly set the minimum depth to 10 m (no WAD).
+## Sample Namelists <a name="namelist"></a>
+
+Sample namelists are under:
+https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/tree/main/namelist
+
+note the reference namelist is just that and the cfg one is the one where we have changed things.
+
+There is also a sample output of where the two are merge,
+and a sample of ocean.output from NEMO itself.
+
 
 ## What the changes in the code do <a name="codedoes"></a>
 
