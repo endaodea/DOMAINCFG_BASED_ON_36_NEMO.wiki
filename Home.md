@@ -105,3 +105,11 @@ In reality we should be interpolating to the grid when the SSH is at rest.
 So I createe a separate mesh_mask file that has the SSH reduced by 10 m for weights creation.
 
 ## Sample outputs <a name="outputs"></a>
+
+The header file of the resultant domain_cfg file for AMM15 is here:
+https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/main/namelist/domain_cfg.nc.txt
+
+Note the extra variable:
+```cdl
+	double rn_wd_ref_depth ;
+```
