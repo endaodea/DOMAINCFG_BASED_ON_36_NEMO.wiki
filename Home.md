@@ -2,7 +2,7 @@
 1. [Some notes on using adhoc code to create a NEMO 4.0.x WEAD CFG FILE](#introduction)
 2. [What the changes in the code does](#codedoes)
 3. [Other out of date CEOD comments](#other)
-
+4. [Sample Outputs](#outputs)
 # Some notes on using this Ad-hoc code to create a NEMO 4.0.X  WAD CFG fILE <a name="introduction"></a>
 
 Most important note is not to rely on this code. Ideally we need to get NEMO tools to do this in the first place.
@@ -103,3 +103,5 @@ The mesh mask comment could be relevant for weights creation when interpolating.
 We don't want to interpolate to the +10 m grid as in the domain cfg file.
 In reality we should be interpolating to the grid when the SSH is at rest.
 So I createe a separate mesh_mask file that has the SSH reduced by 10 m for weights creation.
+
+## Sample outputs <a name="outputs"></a>
