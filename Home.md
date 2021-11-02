@@ -80,7 +80,16 @@ First off it ensures the points in the bdy rim (15 points wide hardwired here) a
 going to contain any WAD points by explicitly making them deep.
 https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90#L1870
 ```fortran
+      DO jj = 1, jpj
+         DO ji = 1, jpi
+            !CEODIF( mig(ji) <= 2 .or. mjg(jj) <= 2  .or. mig(ji) >= jpiglo-2 .or.  mjg(jj) >=jpjglo-2) then
+            IF( mig(ji) <= 15   .or. mjg(jj) <=15  .or.  mjg(jj) >=jpjglo-15) then
+               IF( bathy(ji,jj) > 0.0)   then
                   bathy(ji,jj) = max(10.0,bathy(ji,jj)) !
+               ENDIF
+            ENDIF
+         END DO
+      END DO
 ```
 Then it adds to the raw bathymetry the offset (say 10m)
 https://github.com/endaodea/DOMAINCFG_BASED_ON_36_NEMO/blob/eb765e0019ba3f76fff14300ef71dc50765de0ea/NEMOGCM/NEMO/OPA_SRC/DOM/domzgr.F90#L1876
