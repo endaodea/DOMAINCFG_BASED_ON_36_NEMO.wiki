@@ -65,10 +65,10 @@ and
 **rn_wd_ref_depth = 10** . means we set the reference level as 10 m. In a non WAD case this might be 0 m.
 We also need to set a minimum s bot level to some small >0 value.
 
-Note for SF12 Coordinates they use the value of rn_hc to go form pure sigma to s coordintes.
+Note for SF12 Coordinates they use the value of rn_hc to go form pure sigma to s coordinates.
 on a regular grid that is set as 50 m as in AMM15 we have 50 levels.
 To get that to occur in the same place wit the reference height of 10 m we need to change that to 60 m.
-
+_**rn_hc=60,**_
 
 The key piece of src code is:
 
